@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17283d" />
+  <meta name="description" content="Online Enrollment System" />
+  <link rel="icon" type="image/jpeg" href="assets/school-logo.jpg" />
+  <title>Online Enrollment System</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+</head>
+
+<body>
+  <div id="landing-page">
+    <header class="landing-nav">
+      <div class="landing-nav-container">
+        <div class="landing-nav-brand">
+          <div class="brand-mark"><img src="assets/school-logo.jpg" alt="School logo"></div>
+          <div><b>ONLINE ENROLLMENT</b><small>Samput, Paniqui, Tarlac</small></div>
+        </div>
+        <div class="landing-nav-links">
+          <a href="#about" class="nav-link"><i data-lucide="info" width="14" height="14"></i> About</a>
+          <a href="#courses" class="nav-link"><i data-lucide="book-open" width="14" height="14"></i> Academics</a>
+          <a href="#alumni-sec" class="nav-link"><i data-lucide="user-round" width="14" height="14"></i> Alumni</a>
+          <a href="#news-sec" class="nav-link"><i data-lucide="bell" width="14" height="14"></i> News</a>
+          <a href="#contact-sec" class="nav-link"><i data-lucide="phone" width="14" height="14"></i> Contact</a>
+        </div>
+        <div class="landing-nav-actions">
+          <a href="#portal" class="btn primary nav-cta-btn">Student Portal</a>
+        </div>
+        <button class="landing-menu-toggle" data-action="toggle-landing-menu" aria-label="Toggle Navigation">
+          <i data-lucide="menu" width="20" height="20"></i>
+        </button>
+      </div>
+      <div class="landing-mobile-menu">
+        <a href="#about" class="nav-link" data-action="close-landing-menu"><i data-lucide="info" width="14"
+            height="14"></i> About</a>
+        <a href="#courses" class="nav-link" data-action="close-landing-menu"><i data-lucide="book-open" width="14"
+            height="14"></i> Academics</a>
+        <a href="#news-sec" class="nav-link" data-action="close-landing-menu"><i data-lucide="bell" width="14"
+            height="14"></i> News</a>
+        <a href="#alumni-sec" class="nav-link" data-action="close-landing-menu"><i data-lucide="user-round" width="14"
+            height="14"></i> Alumni</a>
+        <a href="#contact-sec" class="nav-link" data-action="close-landing-menu"><i data-lucide="phone" width="14"
+            height="14"></i> Contact</a>
+        <a href="#portal" class="btn primary nav-cta-btn" data-action="close-landing-menu">Student Portal</a>
+      </div>
+    </header>
+
+    <div id="portal" class="login-page">
+      <div class="login-visual">
+
+        <div class="visual-copy">
+          <span class="eyebrow">ONLINE ENROLLMENT / 2026–2027</span>
+          <h1>Make your enrollment official.</h1>
+          <p>A guided enrollment workspace for St. Rose College students. Clear steps, fewer surprises, and a record you
+            can trust.</p>
+          <div class="login-steps">
+            <div class="step-line"></div>
+            <span><i data-lucide="check" width="14" height="14"></i> Student-first by design</span>
+            <span><i data-lucide="check" width="14" height="14"></i> Schedule-aware</span>
+            <span><i data-lucide="check" width="14" height="14"></i> Ready when you are</span>
+          </div>
+        </div>
+        <img src="assets/campus-study-editorial.jpg" alt="Student walking across a St. Rose campus courtyard">
+      </div>
+      <div class="login-form-wrap">
+        <form class="login-form" data-action="login">
+
+          <span class="eyebrow">STUDENT ACCESS / RECORD REVIEW</span>
+          <div class="access-rule"></div>
+          <h2>Welcome back.</h2>
+          <p class="muted">Sign in to continue your enrollment.</p>
+          <label>Student ID<input id="field-login-id" name="id" placeholder="e.g. 2026-0001" required></label>
+          <label>Password<input id="field-login-password" name="password" type="password"
+              placeholder="Enter your password" required></label>
+          <div class="form-row">
+            <label class="check-label"><input type="checkbox"> Remember me</label>
+            <button type="button" class="link-btn">Forgot password?</button>
+          </div>
+          <div id="login-error-container"></div>
+          <button type="submit" class="btn primary">Sign in <i data-lucide="arrow-right" width="16"
+              height="16"></i></button>
+          <div class="access-state"><span><i></i> Enrollment period open</span><span>Step 0 of 6</span></div>
+        </form>
+      </div>
+    </div>
+
+    <section id="about" class="landing-section about-section">
+      <div class="landing-section-container">
+        <span class="eyebrow">ABOUT ST. ROSE COLLEGE</span>
+        <h2>Shaping values, inspiring minds.</h2>
+        <div class="about-grid">
+          <div class="about-main">
+            <p class="lead">St. Rose College is a premier higher educational institution dedicated to providing
+              holistic, student-centered learning. Since 1985, our commitment has been to foster academic rigor and
+              moral integrity.</p>
+            <p>We offer state of the art facilities, specialized curricula, and a nurturing environment designed to
+              empower young professionals to excel in their chosen fields and become constructive leaders in society.
+            </p>
+          </div>
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <h4><i data-lucide="award" width="18" height="18"></i> Academic Excellence</h4>
+              <p>Top-tier education delivered by highly qualified faculty members and industry experts.</p>
+            </div>
+            <div class="pillar-card">
+              <h4><i data-lucide="users" width="18" height="18"></i> Character Formation</h4>
+              <p>Nurturing empathy, ethical decision-making, and strong moral foundations.</p>
+            </div>
+            <div class="pillar-card">
+              <h4><i data-lucide="globe" width="18" height="18"></i> Global Preparedness</h4>
+              <p>Building skills that are highly relevant to international industries and global trends.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="landing-section courses-section">
+      <div class="landing-section-container">
+        <span class="eyebrow">ACADEMIC OFFERINGS</span>
+        <h2>Explore our degree programs.</h2>
+        <p class="section-desc">We offer diverse and industry-aligned programs under dedicated schools to give you
+          focused training.</p>
+        <div class="academic-carousel">
+          <div class="academic-carousel-track-container">
+            <div class="academic-carousel-track">
+              <div class="academic-slide active">
+                <div class="landing-course-card">
+                  <div class="landing-course-icon"><i data-lucide="book-open" width="22" height="22"></i></div>
+                  <h3>BS Computer Science</h3>
+                  <span class="dept-badge">School of Computing</span>
+                  <p>Explore algorithms, intelligent systems, and computational thinking.</p>
+                </div>
+              </div>
+              <div class="academic-slide">
+                <div class="landing-course-card">
+                  <div class="landing-course-icon"><i data-lucide="book-open" width="22" height="22"></i></div>
+                  <h3>BS Criminology</h3>
+                  <span class="dept-badge">School of Criminal Justice</span>
+                  <p>Build expertise in criminal investigation, law enforcement, and public safety systems.</p>
+                </div>
+              </div>
+              <div class="academic-slide">
+                <div class="landing-course-card">
+                  <div class="landing-course-icon"><i data-lucide="book-open" width="22" height="22"></i></div>
+                  <h3>Bachelor of Secondary Education</h3>
+                  <span class="dept-badge">School of Education</span>
+                  <p>Develop subject mastery and the craft of meaningful teaching.</p>
+                </div>
+              </div>
+              <div class="academic-slide">
+                <div class="landing-course-card">
+                  <div class="landing-course-icon"><i data-lucide="book-open" width="22" height="22"></i></div>
+                  <h3>BS Accountancy</h3>
+                  <span class="dept-badge">School of Business</span>
+                  <p>Master financial reporting, taxation, and corporate strategy.</p>
+                </div>
+              </div>
+              <div class="academic-slide">
+                <div class="landing-course-card">
+                  <div class="landing-course-icon"><i data-lucide="book-open" width="22" height="22"></i></div>
+                  <h3>BS Business Administration</h3>
+                  <span class="dept-badge">School of Business</span>
+                  <p>Develop skills in management, marketing, and entrepreneurship.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control prev academic-prev" aria-label="Previous Slide">
+            <i data-lucide="chevron-left" width="24" height="24"></i>
+          </button>
+          <button class="carousel-control next academic-next" aria-label="Next Slide">
+            <i data-lucide="chevron-right" width="24" height="24"></i>
+          </button>
+          <div class="carousel-indicators academic-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+            <button class="indicator" data-slide="3"></button>
+            <button class="indicator" data-slide="4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="alumni-sec" class="landing-section alumni-section">
+      <div class="landing-section-container">
+        <div class="alumni-grid">
+          <div class="alumni-img-col">
+            <img src="assets/alumni.jpg" alt="St. Rose College Alumni" class="alumni-hero-img">
+          </div>
+          <div class="alumni-info-col">
+            <span class="eyebrow">ST. ROSE ALUMNI ASSOCIATION</span>
+            <h2>A lifelong connection to excellence.</h2>
+            <p class="lead">Our graduates are paving the way in technology, education, business, and public service
+              worldwide.</p>
+            <p>As a St. Rose alumnus, you join a vibrant global network of over 10,000 professionals. Gain access to
+              continuing education, career mentorship, events, and opportunities to give back to the next generation of
+              students.</p>
+            <div class="alumni-stats">
+              <div><b>92%</b><small>Employment Rate</small></div>
+              <div><b>10k+</b><small>Active Members</small></div>
+              <div><b>15+</b><small>Countries Represented</small></div>
+            </div>
+            <div class="alumni-actions">
+              <button class="btn primary">Join the Alumni Network</button>
+              <button class="text-btn">Read success stories <i data-lucide="chevron-right" width="15"
+                  height="15"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news-sec" class="landing-section news-section">
+      <div class="landing-section-container">
+        <span class="eyebrow">LATEST ANNOUNCEMENTS</span>
+        <h2>Latest News & Updates</h2>
+
+        <div class="news-carousel">
+          <div class="news-carousel-track-container">
+            <div class="news-carousel-track">
+              <!-- Slide 1 -->
+              <div class="news-slide active">
+                <img src="assets/news1.jpg" alt="Enrollment Deadline Extended">
+              </div>
+              <!-- Slide 2 -->
+              <div class="news-slide">
+                <img src="assets/news2.jpg" alt="No Classes on August 29">
+              </div>
+              <!-- Slide 3 -->
+              <div class="news-slide">
+                <img src="assets/news3.jpg" alt="Enrollment Period Now Open">
+              </div>
+              <!-- Slide 4 -->
+              <div class="news-slide">
+                <img src="assets/news4.jpg" alt="New Campus Facilities Launch">
+              </div>
+              <div class="news-slide">
+                <img src="assets/news5.jpg" alt="New Campus Facilities Launch">
+              </div>
+            </div>
+          </div>
+
+
+          <button class="carousel-control prev" aria-label="Previous Slide">
+            <i data-lucide="chevron-left" width="24" height="24"></i>
+          </button>
+          <button class="carousel-control next" aria-label="Next Slide">
+            <i data-lucide="chevron-right" width="24" height="24"></i>
+          </button>
+
+
+          <div class="carousel-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+            <button class="indicator" data-slide="3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video-sec" class="landing-section video-section">
+      <div class="landing-section-container">
+
+        <span class="eyebrow">CAMPUS LIFE</span>
+        <h2>Experience St. Rose College</h2>
+        <p class="section-desc">See what life looks like inside our campus vibrant, inclusive, and built for growth.
+        </p>
+
+        <div class="video-container">
+          <video controls poster="assets/campus-study-editorial.jpg">
+            <source src="assets/rose.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <footer class="landing-footer">
+      <div class="footer-container">
+        <div class="footer-brand-col">
+          <div class="footer-logo">
+            <div class="brand-mark"><img src="assets/school-logo.jpg" alt="School logo"></div>
+            <b>ST. ROSE COLLEGE</b>
+          </div>
+          <p class="footer-tagline">Providing holistic and excellence-driven education since 1985. Shaping leaders of
+            tomorrow.</p>
+        </div>
+        <div id="admission" class="footer-col">
+          <h3>Admission</h3>
+          <ul>
+            <li><a href="#">How to Enroll</a></li>
+            <li><a href="#">Admission Requirements</a></li>
+            <li><a href="#">Tuition & Fees</a></li>
+            <li><a href="#">Scholarships & Grants</a></li>
+            <li><a href="#">Registrar Contact</a></li>
+          </ul>
+        </div>
+        <div id="contact-sec" class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="contact-list">
+            <li><i data-lucide="map-pin" width="14" height="14"></i> Samput, Paniqui, Tarlac, Philippines</li>
+            <li><i data-lucide="mail" width="14" height="14"></i> registrar@strose.edu</li>
+            <li><i data-lucide="phone" width="14" height="14"></i> +639222222222</li>
+            <div class="footer-socials">
+
+              <a href="#" aria-label="Facebook" class="social-facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3.5l.5-4H13V9c0-.67.33-1 1-1z" />
+                </svg>
+              </a>
+
+
+              <a href="#" aria-label="Telegram">
+                <i data-lucide="send" width="18" height="18"></i>
+              </a>
+
+
+              <a href="#" aria-label="Instagram" class="social-instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+
+            </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <span>&copy; 2026 St. Rose College Educational Foundation, Inc. All rights reserved.</span>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <span>•</span>
+            <a href="#">Terms of Service</a>
+
+
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <div id="root"></div>
+  <script src="app.js" defer></script>
+
+</body>
+
+</html>
